@@ -1,4 +1,4 @@
-# Being Human: Return Denied
+# being-human-return-denied-20261213
 
 A one-sentence product review of being human, written by `main.py` to
 `/output/entry.txt`: a return attempt blocked by a birth-certificate
